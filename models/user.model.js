@@ -20,6 +20,13 @@ required:true
         type:String,
         enum:["user","admin"],
         default:"user"
+    },
+    restPasswordToken:{
+        type: String
+
+    },
+    restPasswordExpires: {
+        type:Date
     }
 },{timestamps:true})
 
